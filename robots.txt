@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bularmtong.github.io/sitemap.xml
